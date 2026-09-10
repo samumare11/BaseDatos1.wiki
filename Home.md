@@ -1,4 +1,4 @@
-#ENTREVISTA DE LEVANTAMIENTO DE REQUERIMIENTOS
+# ENTREVISTA DE LEVANTAMIENTO DE REQUERIMIENTOS
 
 **Proyecto:** Sistema de Registro de Ventas para Ferretería "Quique"
 
