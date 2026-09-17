@@ -1,3 +1,6 @@
+# Modelo Relacional (Diagrama en Texto)
+
+```text
 CLIENTE                 VENTA                  DETALLE_VENTA               PRODUCTO                PROVEEDOR
 +------------------+    +------------------+   +-----------------------+   +-------------------+   +-----------------------+
 | id_cliente {PK}  |    | id_venta    {PK} |   | id_venta    {PK, FK}  |   | id_producto  {PK} |   | id_proveedor     {PK} |
@@ -17,3 +20,4 @@ CLIENTE                 VENTA                  DETALLE_VENTA               PRODU
                         | id_empleado {PK} |
                         | nombre_empleado  |
                         +------------------+
+```
